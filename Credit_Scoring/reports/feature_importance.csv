@@ -1,0 +1,21 @@
+feature,importance
+checking_status_no checking,0.10453763452410703
+credit_amount_per_month,0.08577651953162978
+credit_amount,0.07119100531982633
+installment_amount_proxy,0.06716607089511757
+duration,0.06567759781558159
+age,0.06428547917431085
+checking_status_<0,0.05386956475330019
+credit_history_critical/other existing credit,0.02638621527415884
+residence_since,0.02241408669689549
+savings_status_<100,0.022057217848712795
+checking_status_0<=X<200,0.021539619204712965
+installment_commitment,0.021301998434371815
+purpose_used car,0.019901688505137613
+other_payment_plans_none,0.01823250750217093
+purpose_radio/tv,0.01588167953864304
+purpose_new car,0.013327565154605949
+savings_status_no known savings,0.013038104598740035
+long_term_loan,0.01261867818216707
+housing_own,0.012340036272027916
+property_magnitude_real estate,0.011995183424809012

@@ -1,0 +1,25 @@
+{
+    "dataset_summary": {
+        "rows": 1000,
+        "columns": 27,
+        "missing_values": 0,
+        "duplicate_rows": 0
+    },
+    "best_model": "Random Forest",
+    "best_params": {
+        "classifier__max_depth": 10,
+        "classifier__max_features": "sqrt",
+        "classifier__min_samples_leaf": 3,
+        "classifier__n_estimators": 100
+    },
+    "best_cross_validation_roc_auc": 0.8035714285714286,
+    "test_metrics": {
+        "accuracy": 0.69,
+        "precision": 0.8305084745762712,
+        "recall": 0.7,
+        "f1_score": 0.7596899224806202,
+        "roc_auc": 0.7821428571428571
+    },
+    "train_rows": 800,
+    "test_rows": 200
+}

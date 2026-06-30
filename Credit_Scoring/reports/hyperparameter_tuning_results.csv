@@ -1,0 +1,4 @@
+model,best_roc_auc,best_params
+Random Forest,0.8035714285714286,"{'classifier__max_depth': 10, 'classifier__max_features': 'sqrt', 'classifier__min_samples_leaf': 3, 'classifier__n_estimators': 100}"
+Logistic Regression,0.7845982142857142,{'classifier__C': 0.1}
+Decision Tree,0.7355282738095238,"{'classifier__criterion': 'entropy', 'classifier__max_depth': 3, 'classifier__min_samples_leaf': 5}"
